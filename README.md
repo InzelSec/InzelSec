@@ -1,7 +1,6 @@
 ## Hello
 
-Sou graduando em Engenharia de Software, Aspirante a Oficial da Reserva (R/2) do Exército Brasileiro e entusiasta de Cibersegurança, com foco em Segurança Ofensiva e Pentest.
-Atuo de forma prática na área, resolvendo CTFs, desenvolvendo e publicando ferramentas próprias, além de escrever artigos técnicos e write-ups de CTFs, documentando processos, técnicas e aprendizados. Também desenvolvo projetos de software, unindo programação e segurança para criar soluções aplicáveis a cenários reais.
+I am a Software Engineering graduate, Reserve Officer Candidate (R/2) in the Brazilian Army, and Cybersecurity professional with a focus on Offensive Security and Penetration Testing. I take a hands-on approach in the field by solving CTFs, developing and publishing custom tools, and writing technical articles and CTF write-ups to document processes, techniques, and lessons learned. I also develop software projects, combining programming and security to build solutions applicable to real-world scenarios.
 
 <p align="center">
   <a href="https://inzelsec.github.io/portfolio/">
